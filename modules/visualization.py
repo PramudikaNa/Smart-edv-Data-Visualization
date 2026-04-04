@@ -16,7 +16,6 @@ def auto_plot(df, col, types):
 
     return fig
 
-
 def plot_correlation_heatmap(df):
     fig, ax = plt.subplots()
 
